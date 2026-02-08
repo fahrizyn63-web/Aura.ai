@@ -1,0 +1,2 @@
+# Aura.ai
+AI SUPER PINTAR
